@@ -3,12 +3,10 @@
   <a href="https://github.com/Kaidesuyo/Hydrogen-Music" target="blank">
     <img src="img/icon.png" alt="Logo" width="156" height="156">
   </a>
-  <h2 align="center" style="font-weight: 600">Hydrogen Music</h2>
-  <img src="img/rebuilding.png" alt="">
+  <h2 align="center" style="font-weight: 600">Oxygen Music</h2>
 
 ## ⚠️ 注意：
-- 本项目是为了尽快应付毕业设计的产物，没有根据软件工程规范编写，仅供参考！
-- 本项目下半年会进行重构，届时会重写所有源代码，请在接受此条件的前提下提交PR。
+- 请注意：本项目是已经被删库的[Hydrogen-Music](https://github.com/Kaidesuyo/Hydrogen-Music)的分支。
 - 由于本地管理功能并不完善，请尽量将其作为流媒体播放器使用。
 - 因网易增加了网易云盾验证，密码与邮箱登录无法使用，请使用二维码登录。
 - 请尽量不要使用云盘中的上传功能，目前上传失败概率大且内存无法得到释放。
@@ -52,7 +50,7 @@ npm start
 
 ## 灵感来源
 
-网易云音乐API：[Binaryify/NeteaseCloudMusicApi](https://github.com/Binaryify/NeteaseCloudMusicApi)<br />
+网易云音乐API：[NeteaseCloudMusicApiEnhanced/api-enhanced](https://github.com/NeteaseCloudMusicApiEnhanced/api-enhanced)<br />
 哔哩哔哩API：[SocialSisterYi/bilibili-API-collect](https://github.com/SocialSisterYi/bilibili-API-collect)
 
 - [qier222/YesPlayMusic](https://github.com/qier222/YesPlayMusic)
