@@ -55,7 +55,7 @@ const createWindow = () => {
         minWidth: 1024,
         minHeight: 672,
         frame: false,
-        title: "Hydrogen Music",
+        title: "Oxygen Music",
         icon: path.resolve(__dirname, './src/assets/icon/icon.ico'),
         backgroundColor: '#fff',
         //记录窗口大小

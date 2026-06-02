@@ -108,7 +108,7 @@ module.exports = function InitTray(win, app, iconPath) {
                 }
             }
         ])
-        tray.setToolTip('Hydrogen Music')
+        tray.setToolTip('Oxygen Music')
         tray.setContextMenu(contextMenu)
         tray.on('double-click', function () {
             win.show();

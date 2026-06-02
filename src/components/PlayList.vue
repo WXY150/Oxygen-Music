@@ -27,7 +27,7 @@
         widgetState.value = true;
         lyricShow.value = false
       }
-      windowApi.setWindowTile('Hydrogen Music')
+      windowApi.setWindowTile('Oxygen Music')
       clearTimeout(clearMusic)
     }, 300);
   }

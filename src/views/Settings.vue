@@ -263,7 +263,7 @@ const save = () => {
     noticeOpen("设置已保存", 2)
 }
 const toGithub = () => {
-    windowApi.toRegister("https://github.com/Kaidesuyo/Hydrogen-Music")
+    windowApi.toRegister("https://github.com/TTLLSSFF/Oxygen-Music")
 }
 
 const setCustomFont = () => {

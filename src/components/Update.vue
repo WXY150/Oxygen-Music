@@ -4,7 +4,7 @@
   const otherStore = useOtherStore()
   const show = ref(true)
   const toUpdate = () => {
-    windowApi.toRegister("https://github.com/Kaidesuyo/Hydrogen-Music/releases")
+    windowApi.toRegister("https://github.com/TTLLSSFF/Oxygen-Music/releases")
   }
   const close = () => {
     show.value = !show.value
@@ -21,7 +21,7 @@
             <div class="logo">
                 <img src="../assets/icon/icon.ico" alt="">
                 <div class="logo-title">
-                    <div>Hydrogen</div>
+                    <div>Oxygen</div>
                     <div>Music</div>
                 </div>
             </div>
